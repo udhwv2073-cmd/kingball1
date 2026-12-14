@@ -1,0 +1,26 @@
+build-headless/
+build/
+build-test/
+build-wsl-*/
+docs/html/
+Doxyfile
+build-win/
+build-*/
+vcpkg/
+vcpkg_installed/
+dist/
+.zcode/
+tools/*_bin
+*.save
+# Test fixture for the career_match smoke test.
+!data/menu_smoke_career_match/career.save
+
+
+# KINGBALL1 local junk
+dist-windows/user/
+dist-windows/log.txt
+*.log
+__pycache__/
+build*/
+vcpkg/
+
