@@ -60,7 +60,7 @@ CreditsPage::~CreditsPage() {}
 void CreditsPage::InitCreditsContents() {
   AddCredit("PROPERLY DECENT presents");
   AddHeader("KINGBALL1");
-  AddSubHeader("Gameplay Football engine");
+  AddSubHeader("KINGBALL1 engine");
   AddWhitespace();
   AddWhitespace();
 
