@@ -221,13 +221,16 @@ std::string Localization::GetLanguageDisplayName(const std::string& code) {
   // are correct regardless of the compiler's source-charset handling
   // (MSVC without /utf-8 would otherwise mangle UTF-8 literals).
   if (code == "es")
-    return "Espa\xC3\xB1" "ol";
+    return "Espa\xC3\xB1"
+           "ol";
   if (code == "fr")
-    return "Fran\xC3\xA7" "ais";
+    return "Fran\xC3\xA7"
+           "ais";
   if (code == "de")
     return "Deutsch";
   if (code == "pt")
-    return "Portugu\xC3\xAA" "s";
+    return "Portugu\xC3\xAA"
+           "s";
   if (code == "ar")
     return "\xD8\xA7\xD9\x84\xD8\xB9\xD8\xB1\xD8\xA8\xD9\x8A\xD8\xA9";
   return code;
